@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="as">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="শিলিখাবাৰী যুৱ সংঘ — Community, Culture and Service.">
+<title>শিলিখাবাৰী যুৱ সংঘ | Shilikhabari Yuva Sangha</title>
+<style>
+:root{--green:#145b3b;--green2:#1f8054;--mint:#eaf5ee;--gold:#e9b949;--ink:#17251d;--muted:#64736a;--paper:#fbfdfb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Assamese","Noto Sans",sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+a{color:inherit;text-decoration:none}.top{background:var(--green);color:white;text-align:center;padding:8px 16px;font-size:.9rem}
+header{position:sticky;top:0;z-index:5;background:#ffffffed;backdrop-filter:blur(10px);border-bottom:1px solid #e5eee8}
+.nav{max-width:1120px;margin:auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--green);line-height:1.2}.logo{width:44px;height:44px;border-radius:50%;background:var(--green);color:white;display:grid;place-items:center;font-size:1.35rem;border:3px solid #d8eadf}
+.links{display:flex;gap:18px;align-items:center;font-size:.92rem}.links a:hover{color:var(--green2)}button{border:0;border-radius:999px;padding:9px 15px;background:var(--green);color:white;font-weight:700;cursor:pointer}
+.menu{display:none}
+.hero{background:linear-gradient(115deg,#0e4930ee,#176b46dd),radial-gradient(circle at 85% 20%,#65a879,transparent 40%);color:white;padding:82px 20px 76px}
+.hero-inner{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.3fr .7fr;gap:35px;align-items:center}
+.eyebrow{color:#f6d982;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.82rem}
+h1{font-size:clamp(2.2rem,5vw,4.1rem);line-height:1.13;margin:12px 0 18px}.hero p{max-width:650px;color:#e7f3eb;font-size:1.08rem}
+.hero-card{background:#ffffff16;border:1px solid #ffffff40;border-radius:24px;padding:26px;text-align:center;box-shadow:0 18px 45px #052a1a30}
+.emblem{width:140px;height:140px;border:2px solid #f5d77c;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;font-size:3.5rem;background:#ffffff12}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn-light{background:white;color:var(--green)}.btn-outline{background:transparent;border:1px solid #ffffff9c}
+section{padding:66px 20px}.wrap{max-width:1120px;margin:auto}.section-head{text-align:center;margin-bottom:34px}.section-head small{color:var(--green2);font-weight:800;letter-spacing:.08em}.section-head h2{font-size:clamp(1.7rem,3vw,2.5rem);margin:5px 0;color:var(--green)}.section-head p{color:var(--muted);margin:0}
+.about-grid,.cards,.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.about-box,.card{background:white;border:1px solid #e4eee7;border-radius:18px;padding:23px;box-shadow:0 8px 24px #164b2b0b}
+.about-box .icon,.card .icon{font-size:1.8rem}.about-box h3,.card h3{margin:8px 0;color:var(--green)}
+.soft{background:var(--mint)}.event{border-top:4px solid var(--gold)}
+.gallery-tile{min-height:170px;border-radius:18px;padding:18px;display:flex;align-items:end;color:white;font-weight:800;background:linear-gradient(145deg,#1b6545,#8bbd8d)}
+.gallery-tile:nth-child(2){background:linear-gradient(145deg,#81552d,#d8ae69)}.gallery-tile:nth-child(3){background:linear-gradient(145deg,#344c73,#9ab8cf)}
+.gallery-tile:nth-child(4){background:linear-gradient(145deg,#5b3d72,#c49bd0)}.gallery-tile:nth-child(5){background:linear-gradient(145deg,#285f66,#91c8bd)}.gallery-tile:nth-child(6){background:linear-gradient(145deg,#6d4a36,#c8a58a)}
+.people{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.person{background:white;border:1px solid #e4eee7;border-radius:16px;padding:18px;text-align:center}.avatar{width:58px;height:58px;margin:auto;border-radius:50%;display:grid;place-items:center;background:var(--mint);font-size:1.5rem}.person strong{display:block;margin-top:9px}.person span{font-size:.88rem;color:var(--muted)}
+.contact{background:var(--green);color:white}.contact .section-head h2{color:white}.contact .section-head p{color:#d8eadf}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.contact-card{background:#ffffff12;border:1px solid #ffffff35;border-radius:18px;padding:22px}.contact-card a{text-decoration:underline}
+footer{background:#0b3524;color:#dcebe1;text-align:center;padding:22px 16px;font-size:.9rem}
+.note{font-size:.85rem;color:var(--muted);margin-top:18px}
+@media(max-width:800px){.hero-inner{grid-template-columns:1fr}.hero-card{max-width:360px}.links{display:none}.menu{display:block}.about-grid,.cards,.gallery{grid-template-columns:1fr 1fr}.people{grid-template-columns:1fr 1fr}.contact-grid{grid-template-columns:1fr}}
+@media(max-width:520px){section{padding:48px 16px}.hero{padding:58px 16px}.about-grid,.cards,.gallery{grid-template-columns:1fr}.nav{padding:10px 14px}.brand{font-size:.9rem}}
+</style>
+</head>
+<body>
+<div class="top" data-as="একতা • সংস্কৃতি • সমাজসেৱা" data-en="Unity • Culture • Community Service">একতা • সংস্কৃতি • সমাজসেৱা</div>
+<header><nav class="nav">
+<a class="brand" href="#home"><span class="logo">শি</span><span>শিলিখাবাৰী যুৱ সংঘ<br><small>Shilikhabari Yuva Sangha</small></span></a>
+<div class="links"><a href="#about" data-as="আমাৰ বিষয়ে" data-en="About">আমাৰ বিষয়ে</a><a href="#activities" data-as="কাৰ্যকলাপ" data-en="Activities">কাৰ্যকলাপ</a><a href="#events" data-as="অনুষ্ঠান" data-en="Events">অনুষ্ঠান</a><a href="#gallery" data-as="ফটো গেলেৰী" data-en="Gallery">ফটো গেলেৰী</a><a href="#contact" data-as="যোগাযোগ" data-en="Contact">যোগাযোগ</a></div>
+<button id="langBtn" aria-label="Change language">English</button>
+</nav></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+<div><div class="eyebrow" data-as="আমাৰ গাঁও • আমাৰ গৌৰৱ" data-en="Our Village • Our Pride">আমাৰ গাঁও • আমাৰ গৌৰৱ</div>
+<h1 data-as="শিলিখাবাৰী যুৱ সংঘ" data-en="Shilikhabari Yuva Sangha">শিলিখাবাৰী যুৱ সংঘ</h1>
+<p data-as="একতা, সহযোগিতা আৰু সাংস্কৃতিক ঐতিহ্যক আগত লৈ সমাজৰ উন্নতিৰ বাবে একেলগে আগবাঢ়ো আহক।" data-en="Bringing people together through unity, cooperation and cultural heritage to build a stronger community.">একতা, সহযোগিতা আৰু সাংস্কৃতিক ঐতিহ্যক আগত লৈ সমাজৰ উন্নতিৰ বাবে একেলগে আগবাঢ়ো আহক।</p>
+<div class="hero-actions"><a class="btn-light" href="#about" style="padding:10px 17px;border-radius:999px;font-weight:800" data-as="আমাৰ বিষয়ে জানক" data-en="Discover Us">আমাৰ বিষয়ে জানক</a><a class="btn-outline" href="#contact" style="padding:10px 17px;border-radius:999px;font-weight:800" data-as="যোগাযোগ কৰক" data-en="Get in Touch">যোগাযোগ কৰক</a></div></div>
+<div class="hero-card"><div class="emblem">🌿</div><strong data-as="আমাৰ শক্তি — আমাৰ একতা" data-en="Our Strength — Our Unity">আমাৰ শক্তি — আমাৰ একতা</strong><p data-as="সকলোৰে সহযোগিতাই সমাজক আগুৱাই নিয়ে।" data-en="Together, we move our community forward.">সকলোৰে সহযোগিতাই সমাজক আগুৱাই নিয়ে।</p></div>
+</div></section>
+<section id="about"><div class="wrap"><div class="section-head"><small>ABOUT US</small><h2 data-as="আমাৰ বিষয়ে" data-en="Who We Are">আমাৰ বিষয়ে</h2><p data-as="এখন সুন্দৰ, সচেতন আৰু ঐক্যবদ্ধ সমাজ গঢ়াৰ প্ৰয়াস।" data-en="Working towards a connected, aware and supportive community.">এখন সুন্দৰ, সচেতন আৰু ঐক্যবদ্ধ সমাজ গঢ়াৰ প্ৰয়াস।</p></div>
+<div class="about-grid"><article class="about-box"><div class="icon">🤝</div><h3 data-as="আমাৰ লক্ষ্য" data-en="Our Mission">আমাৰ লক্ষ্য</h3><p data-as="যুৱ সমাজক একত্ৰিত কৰি সামাজিক, শৈক্ষিক আৰু সাংস্কৃতিক কাম-কাজত উৎসাহিত কৰা।" data-en="To bring young people together and encourage social, educational and cultural activities.">যুৱ সমাজক একত্ৰিত কৰি সামাজিক, শৈক্ষিক আৰু সাংস্কৃতিক কাম-কাজত উৎসাহিত কৰা।</p></article>
+<article class="about-box"><div class="icon">🌱</div><h3 data-as="আমাৰ মূল্যবোধ" data-en="Our Values">আমাৰ মূল্যবোধ</h3><p data-as="সন্মান, সহযোগিতা, দায়িত্ববোধ, ভাতৃত্ববোধ আৰু ঐতিহ্যৰ প্ৰতি শ্ৰদ্ধা।" data-en="Respect, cooperation, responsibility, friendship and respect for our heritage.">সন্মান, সহযোগিতা, দায়িত্ববোধ, ভাতৃত্ববোধ আৰু ঐতিহ্যৰ প্ৰতি শ্ৰদ্ধা।</p></article>
+<article class="about-box"><div class="icon">🎯</div><h3 data-as="আমাৰ প্ৰতিশ্ৰুতি" data-en="Our Commitment">আমাৰ প্ৰতিশ্ৰুতি</h3><p data-as="গাঁৱৰ উন্নতি আৰু প্ৰতিভাৰ বিকাশৰ বাবে একেলগে কাম কৰি যোৱা।" data-en="To keep working together for village development and nurturing local talent.">গাঁৱৰ উন্নতি আৰু প্ৰতিভাৰ বিকাশৰ বাবে একেলগে কাম কৰি যোৱা।</p></article></div></div></section>
+<section class="soft" id="activities"><div class="wrap"><div class="section-head"><small>WHAT WE DO</small><h2 data-as="আমাৰ কাৰ্যকলাপ" data-en="Our Activities">আমাৰ কাৰ্যকলাপ</h2><p data-as="সমাজৰ বাবে, সংস্কৃতিৰ বাবে, সকলোৰে বাবে।" data-en="For our community, our culture and everyone.">সমাজৰ বাবে, সংস্কৃতিৰ বাবে, সকলোৰে বাবে।</p></div>
+<div class="cards"><article class="card"><div class="icon">🎭</div><h3 data-as="সাংস্কৃতিক অনুষ্ঠান" data-en="Cultural Programmes">সাংস্কৃতিক অনুষ্ঠান</h3><p data-as="ৰাস মহোৎসৱ, ভাওনা আৰু থলুৱা সংস্কৃতিৰ চৰ্চা।" data-en="Raas celebrations, Bhaona and local cultural programmes.">ৰাস মহোৎসৱ, ভাওনা আৰু থলুৱা সংস্কৃতিৰ চৰ্চা।</p></article>
+<article class="card"><div class="icon">🧹</div><h3 data-as="সামাজিক সেৱা" data-en="Community Service">সামাজিক সেৱা</h3><p data-as="গাঁওখন পৰিষ্কাৰ-পৰিচ্ছন্ন আৰু সুন্দৰ কৰি ৰখাৰ প্ৰচেষ্টা।" data-en="Initiatives to keep our village clean, healthy and welcoming.">গাঁওখন পৰিষ্কাৰ-পৰিচ্ছন্ন আৰু সুন্দৰ কৰি ৰখাৰ প্ৰচেষ্টা।</p></article>
+<article class="card"><div class="icon">📚</div><h3 data-as="যুৱ বিকাশ" data-en="Youth Development">যুৱ বিকাশ</h3><p data-as="যুৱক-যুৱতীৰ প্ৰতিভা, শিক্ষা আৰু সৃষ্টিশীলতাক উৎসাহ দিয়া।" data-en="Encouraging youth talent, learning and creativity.">যুৱক-যুৱতীৰ প্ৰতিভা, শিক্ষা আৰু সৃষ্টিশীলতাক উৎসাহ দিয়া।</p></article></div></div></section>
+<section id="events"><div class="wrap"><div class="section-head"><small>UPDATES</small><h2 data-as="অনুষ্ঠান আৰু জাননী" data-en="Events & Announcements">অনুষ্ঠান আৰু জাননী</h2><p data-as="আগতীয়া অনুষ্ঠান আৰু নতুন খবৰ ইয়াত প্ৰকাশ কৰক।" data-en="Share upcoming events and community updates here.">আগতীয়া অনুষ্ঠান আৰু নতুন খবৰ ইয়াত প্ৰকাশ কৰক।</p></div>
+<div class="cards"><article class="card event"><div class="icon">🪔</div><h3 data-as="সাংস্কৃতিক অনুষ্ঠান" data-en="Cultural Events">সাংস্কৃতিক অনুষ্ঠান</h3><p data-as="ৰাস, ভাওনা আৰু অন্যান্য সাংস্কৃতিক অনুষ্ঠানৰ তথ্য ইয়াত যোগ কৰক।" data-en="Add details about Raas, Bhaona and other cultural events here.">ৰাস, ভাওনা আৰু অন্যান্য সাংস্কৃতিক অনুষ্ঠানৰ তথ্য ইয়াত যোগ কৰক।</p></article>
+<article class="card event"><div class="icon">📢</div><h3 data-as="জাননী" data-en="Announcements">জাননী</h3><p data-as="সভা, স্বেচ্ছাসেৱা আৰু সংঘৰ গুৰুত্বপূৰ্ণ জাননী ইয়াত প্ৰকাশ কৰক।" data-en="Post meeting notices, volunteering opportunities and important updates here.">সভা, স্বেচ্ছাসেৱা আৰু সংঘৰ গুৰুত্বপূৰ্ণ জাননী ইয়াত প্ৰকাশ কৰক।</p></article>
+<article class="card event"><div class="icon">📅</div><h3 data-as="আগতীয়া কাৰ্যসূচী" data-en="Upcoming Schedule">আগতীয়া কাৰ্যসূচী</h3><p data-as="অনুষ্ঠানৰ তাৰিখ, সময় আৰু স্থান নিশ্চিত হোৱাৰ পিছত ইয়াত লিখক।" data-en="Add event dates, times and venues once confirmed.">অনুষ্ঠানৰ তাৰিখ, সময় আৰু স্থান নিশ্চিত হোৱাৰ পিছত ইয়াত লিখক।</p></article></div></div></section>
+<section class="soft" id="gallery"><div class="wrap"><div class="section-head"><small>MEMORIES</small><h2 data-as="ফটো গেলেৰী" data-en="Photo Gallery">ফটো গেলেৰী</h2><p data-as="আমাৰ অনুষ্ঠান আৰু কাম-কাজৰ স্মৰণীয় মুহূৰ্ত।" data-en="Memorable moments from our events and activities.">আমাৰ অনুষ্ঠান আৰু কাম-কাজৰ স্মৰণীয় মুহূৰ্ত।</p></div>
+<div class="gallery"><div class="gallery-tile" data-as="ৰাস মহোৎসৱ" data-en="Raas Mahotsav">ৰাস মহোৎসৱ</div><div class="gallery-tile" data-as="ভাওনা প্ৰদৰ্শন" data-en="Bhaona Performance">ভাওনা প্ৰদৰ্শন</div><div class="gallery-tile" data-as="সমাজসেৱা" data-en="Community Service">সমাজসেৱা</div><div class="gallery-tile" data-as="যুৱ সমাৰোহ" data-en="Youth Gathering">যুৱ সমাৰোহ</div><div class="gallery-tile" data-as="একতা আৰু সহযোগিতা" data-en="Unity & Cooperation">একতা আৰু সহযোগিতা</div><div class="gallery-tile" data-as="আমাৰ গাঁও" data-en="Our Village">আমাৰ গাঁও</div></div>
+<p class="note" data-as="টোকা: এইবোৰ নমুনা গেলেৰী ব্লক। নিজৰ ফটো যোগ কৰিবলৈ HTML ফাইলত এই অংশৰ টেক্সট ব্লকৰ ঠাইত ছবিৰ লিংক ব্যৱহাৰ কৰিব লাগিব।" data-en="Note: These are sample gallery tiles. Replace them with your own event photos when editing the HTML file.">টোকা: এইবোৰ নমুনা গেলেৰী ব্লক। নিজৰ ফটো যোগ কৰিবলৈ HTML ফাইলত এই অংশৰ টেক্সট ব্লকৰ ঠাইত ছবিৰ লিংক ব্যৱহাৰ কৰিব লাগিব।</p></div></section>
+<section id="contact" class="contact"><div class="wrap"><div class="section-head"><small>CONTACT</small><h2 data-as="যোগাযোগ কৰক" data-en="Get in Touch">যোগাযোগ কৰক</h2><p data-as="আপোনাৰ পৰামৰ্শ, সহযোগিতা আৰু অংশগ্ৰহণক আদৰণি জনাইছোঁ।" data-en="We welcome your ideas, support and participation.">আপোনাৰ পৰামৰ্শ, সহযোগিতা আৰু অংশগ্ৰহণক আদৰণি জনাইছোঁ।</p></div>
+<div class="contact-grid"><div class="contact-card"><h3 data-as="আমাৰ ঠিকনা" data-en="Our Location">আমাৰ ঠিকনা</h3><p>শিলিখাবাৰী, অসম, ভাৰত<br>Shilikhabari, Assam, India</p></div><div class="contact-card"><h3 data-as="আমাৰ সৈতে সংযোগ" data-en="Connect With Us">আমাৰ সৈতে সংযোগ</h3><p data-as="ইয়াত সংঘৰ অফিচিয়েল Facebook পেজ, YouTube চেনেল, ইমেইল আৰু যোগাযোগ নম্বৰ যোগ কৰক।" data-en="Add the organisation's official Facebook page, YouTube channel, email and contact number here.">ইয়াত সংঘৰ অফিচিয়েল Facebook পেজ, YouTube চেনেল, ইমেইল আৰু যোগাযোগ নম্বৰ যোগ কৰক।</p></div></div></div></section>
+</main>
+<footer>© <span id="year"></span> Shilikhabari Yuva Sangha. <span data-as="সকলো অধিকাৰ সংৰক্ষিত।" data-en="All rights reserved.">সকলো অধিকাৰ সংৰক্ষিত।</span></footer>
+<script>
+let lang='as';const btn=document.getElementById('langBtn');btn.addEventListener('click',()=>{lang=lang==='as'?'en':'as';document.documentElement.lang=lang;document.querySelectorAll('[data-as]').forEach(el=>{el.textContent=el.dataset[lang]});btn.textContent=lang==='as'?'English':'অসমীয়া'});document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
